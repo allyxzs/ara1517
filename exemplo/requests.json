@@ -1,0 +1,24 @@
+{
+  "reference_date": "2026-12-18",
+  "jurisdiction": "BR",
+  "requests": [
+    {
+      "company": "Shop Example",
+      "right": "access",
+      "sent_date": "2026-12-01",
+      "status": "sent"
+    },
+    {
+      "company": "App Example",
+      "right": "deletion",
+      "sent_date": "2026-12-08",
+      "status": "sent"
+    },
+    {
+      "company": "Bank Example",
+      "right": "correction",
+      "sent_date": "2026-11-20",
+      "status": "answered"
+    }
+  ]
+}
