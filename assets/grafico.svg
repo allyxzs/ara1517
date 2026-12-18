@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img">
+<rect width="900" height="420" rx="24" fill="#0a0f14"/>
+<text x="36" y="52" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#eef6f2">ARA 1517 — requests by state (demo)</text>
+<text x="36" y="114" font-family="system-ui,sans-serif" font-size="17" fill="#a9bfb4">overdue</text>
+<rect x="300" y="92" width="520.0" height="30" rx="15" fill="#22d3ee"/>
+<text x="832.0" y="114" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#22d3ee">1.00</text>
+<text x="36" y="176" font-family="system-ui,sans-serif" font-size="17" fill="#a9bfb4">due_soon</text>
+<rect x="300" y="154" width="520.0" height="30" rx="15" fill="#22d3ee"/>
+<text x="832.0" y="176" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#22d3ee">1.00</text>
+<text x="36" y="238" font-family="system-ui,sans-serif" font-size="17" fill="#a9bfb4">open</text>
+<rect x="300" y="216" width="4.0" height="30" rx="15" fill="#22d3ee"/>
+<text x="316.0" y="238" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#22d3ee">0.00</text>
+<text x="36" y="300" font-family="system-ui,sans-serif" font-size="17" fill="#a9bfb4">answered</text>
+<rect x="300" y="278" width="520.0" height="30" rx="15" fill="#22d3ee"/>
+<text x="832.0" y="300" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#22d3ee">1.00</text>
+</svg>
